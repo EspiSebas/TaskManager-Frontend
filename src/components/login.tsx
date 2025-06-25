@@ -1,6 +1,6 @@
 import axios from "axios";
 import { useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 
 export const Login = ({ setUser }) => {
   const [email, setEmail] = useState('');
@@ -33,7 +33,7 @@ export const Login = ({ setUser }) => {
   };
 
 
-  const handleSubmit = (e) => {
+  const handleSubmit = (e:any) => {
      e.preventDefault();
   }
 
@@ -83,9 +83,9 @@ export const Login = ({ setUser }) => {
             </form>
             <div className="text-center mt-3 small">
               Dont have an account?{" "}
-              <a href="#" className="text-primary text-decoration-none">
+              <Link to="/register" className="text-primary text-decoration-none">
                 Sign up
-              </a>
+              </Link>
             </div>
           </div>
         </div>
